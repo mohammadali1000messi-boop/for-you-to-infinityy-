@@ -1,0 +1,163 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<title>For You</title>
+
+<style>
+html, body {
+  margin: 0;
+  padding: 0;
+  width: 100%;
+  height: 100%;
+}
+
+body {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  background: linear-gradient(180deg, #e6f4ff, #ffffff);
+  font-family: Arial, sans-serif;
+  overflow: hidden;
+}
+
+/* قاب اصلی */
+.container {
+  width: 90%;
+  max-width: 420px;
+  height: 75%;
+  background: linear-gradient(180deg, #bfe7ff, #ffffff);
+  border-radius: 28px;
+  padding: 24px;
+  box-sizing: border-box;
+  position: relative;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+}
+
+/* متن */
+.text {
+  font-size: 2.2rem;
+  text-align: center;
+  line-height: 1.6;
+  font-weight: 600;
+  margin-bottom: 28px;
+}
+
+/* قاب موزیک */
+.audio-box {
+  background: linear-gradient(180deg, #ffd6e8, #ffffff);
+  border-radius: 18px;
+  padding: 12px;
+}
+
+audio {
+  width: 100%;
+}
+
+/* دکوری‌ها */
+.decor {
+  position: absolute;
+  opacity: 0.6;
+}
+
+/* قلب */
+.heart {
+  width: 26px;
+  height: 26px;
+  background: pink;
+  transform: rotate(-45deg);
+}
+
+.heart::before,
+.heart::after {
+  content: "";
+  width: 26px;
+  height: 26px;
+  background: pink;
+  border-radius: 50%;
+  position: absolute;
+}
+
+.heart::before {
+  top: -13px;
+  left: 0;
+}
+
+.heart::after {
+  left: 13px;
+  top: 0;
+}
+
+/* ستاره */
+.star {
+  width: 20px;
+  height: 20px;
+  background: red;
+  clip-path: polygon(
+    50% 0%,
+    61% 35%,
+    98% 35%,
+    68% 57%,
+    79% 91%,
+    50% 70%,
+    21% 91%,
+    32% 57%,
+    2% 35%,
+    39% 35%
+  );
+}
+
+/* جایگذاری نامنظم */
+.decor:nth-child(1) { top: 6%; left: 6%; transform: rotate(15deg); }
+.decor:nth-child(2) { top: 14%; right: 8%; transform: rotate(-20deg); }
+.decor:nth-child(3) { top: 30%; left: 4%; transform: rotate(35deg); }
+.decor:nth-child(4) { top: 48%; right: 6%; transform: rotate(-10deg); }
+.decor:nth-child(5) { top: 68%; left: 10%; transform: rotate(25deg); }
+.decor:nth-child(6) { top: 22%; right: 28%; }
+.decor:nth-child(7) { top: 42%; left: 30%; }
+.decor:nth-child(8) { top: 62%; right: 34%; }
+.decor:nth-child(9) { top: 10%; left: 45%; }
+</style>
+</head>
+
+<body>
+
+<div class="container">
+
+  <!-- دکور -->
+  <div class="decor heart"></div>
+  <div class="decor heart"></div>
+  <div class="decor heart"></div>
+  <div class="decor heart"></div>
+  <div class="decor heart"></div>
+
+  <div class="decor star"></div>
+  <div class="decor star"></div>
+  <div class="decor star"></div>
+  <div class="decor star"></div>
+
+  <!-- متن -->
+  <div class="text">
+    One month with you<br>
+    filled my life with<br>
+    warmth energy and<br>
+    a deeper love for<br>
+    living and feeling<br>
+    thank you for being<br>
+    my beautiful miracle ❤️
+  </div>
+
+  <!-- موزیک -->
+  <div class="audio-box">
+    <audio controls>
+      <source src="music.mp3" type="audio/mpeg">
+    </audio>
+  </div>
+
+</div>
+
+</body>
+</html>
